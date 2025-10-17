@@ -1,0 +1,72 @@
+@use 'fonts';
+.hero{
+    max-height: 75vh;
+    height: 100%;
+    padding: 64px 0  60px;
+    background-image: url(../img/logo.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+
+    &::before{
+        content: '';
+        position: absolute;
+        inset: 0;
+        -webkit-backdrop-filter: blur(5px);
+        backdrop-filter: blur(5px);
+        z-index: 0;
+    }
+
+    @media (max-width: 640px ) {
+        max-height: 45vh;
+        height: 100%;
+        background-image: url(../img/logo.jpeg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        &__info{
+            display: block;
+        }
+    }
+
+    @media (max-width: 1024px) {
+        height: 100%;
+        padding: 30px 0  26px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    &__info{
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+    &__text{
+        margin: 64px 0 64px;
+        font-size: 65px;
+        line-height: 56px;
+        color: #FFF;
+        text-shadow:  0 0 6px rgba(255, 182, 193, 0.6), 0 0 20px rgba(255, 182, 193, 0.4);
+        font-family: fonts.$fontPrincipal;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+
+        @media (max-width: 640px) {
+            margin: 0 0 28px;
+            font-size: 34px;
+            line-height: 28px;
+        }
+
+        @media (max-width: 1024px){
+            margin: 34px 0 34px;
+        }
+    }
+
+
+}

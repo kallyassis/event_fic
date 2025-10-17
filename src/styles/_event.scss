@@ -1,0 +1,72 @@
+@use 'variables';
+@use 'fonts';
+.event{
+
+    &--bem-vindo{
+        background-image: linear-gradient(-180deg, variables.$lilas1 25%, variables.$lilas2);
+        }
+
+    &--sugestao{
+        background-image: linear-gradient(-180deg, variables.$lilas2 25%, variables.$lilas3);
+    }
+
+    &--acompanhante{
+        background-image: linear-gradient(-180deg, variables.$lilas3 25%, variables.$lilas4);
+    }
+
+    &--termos{
+        background-image: linear-gradient(-180deg, variables.$lilas4 25%, variables.$lilas5 )
+    }
+
+    .container{
+        padding: 64px 0 64px;
+        display: flex;
+        gap: 30px;
+
+        &--image-rigth{
+            flex-direction: row-reverse;
+        }
+
+        @media (max-width: 640px) {
+            display: block;
+
+            padding: 24px 0 24px;
+        }
+    }
+
+    &__details{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        &__title{
+            color: variables.$corDoText;
+            font-size: 40px;
+            font-family: fonts.$fontPrincipal;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        &__description{
+            font-size: 14;
+            color: variables.$corDoText; ;
+            line-height: 25px;
+            font-family:fonts.$fontSecundaria;
+            font-weight: 200;
+        }
+
+        @media (max-width: 640px) {
+            text-align: center;
+        }
+    }
+
+    &__image{
+        width: 360px;
+        border-radius: 10px;
+
+
+        @media (max-width: 640px) {
+            width: 100%;
+            margin-top: 15px;
+        }
+    }
+}

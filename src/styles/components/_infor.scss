@@ -1,0 +1,56 @@
+@use '../fonts';
+
+.hero__info{
+    padding: 16px 24px;
+    background: transparent;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    background: rgba(0,0,0, .5);
+    position: relative;
+    z-index: 1;
+
+    &__list{
+        display: flex;
+        gap: 40px;
+        justify-content: center;
+        list-style: none;
+
+        &__item{
+            font-size: 14px;
+            font-family: fonts.$fontSecundaria;
+            color: #fff;
+
+            b{
+                display: block;
+                font-size: 30px;
+                color: #fff;
+                font-family: fonts.$fontPrincipal;
+            }
+
+        }
+    }
+
+    @media (max-width: 640px) {
+        padding: 8px  8px;
+        display: block;
+
+        &__list{
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 10px;
+            &__item{
+                text-align: center;
+                font-size: 10px;
+
+                b{
+                    font-size: 24px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 1024px){
+        gap: 20px;
+    }
+}

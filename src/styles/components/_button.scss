@@ -1,0 +1,30 @@
+@use '../variables';
+@use '../fonts';
+.button{
+    padding: 10px 15px;
+    background-color: variables.$lilas3;
+    border: none;
+    font-size: 12px;
+    border-radius: 10px;
+    font-family: fonts.$fontSecundaria;
+    color: variables.$corDoText;
+
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+
+    &:hover{
+        opacity: .8;
+    }
+
+    &:active{
+        transform: scale(0.9);  
+    }
+
+    @media (max-width: 640px) {
+        
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+}
